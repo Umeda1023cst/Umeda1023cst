@@ -1,16 +1,14 @@
-## Hi there 👋
+# Welcome!
 
-<!--
-**Umeda1023cst/Umeda1023cst** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Skills
 
-Here are some ideas to get you started:
+- **Languages**: JavaScript/TypeScript, Python, PHP
+- **Frameworks**: React.js, React Native, Node.js, Vue.js, FastAPI
+- **Tools**: Git, Docker, Visual Studo Code
+- **OS**: Mac OS, Windows OS, Linux/Unix
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+
+### [Project Name](https://github.com/username/project)
+Description of the project. What it does, main features, and technologies used.
+
